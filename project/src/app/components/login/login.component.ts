@@ -75,7 +75,7 @@ import { LoginRequest } from '../../models/user.model';
 
         <div class="demo-credentials">
           <h4>Demo Credentials:</h4>
-          <p><strong>Email:</strong> demo@example.com</p>
+            <p><strong>Email:</strong> demo&#64;example.com</p>
           <p><strong>Password:</strong> password123</p>
         </div>
       </div>

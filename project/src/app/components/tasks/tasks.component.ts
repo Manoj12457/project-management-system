@@ -873,7 +873,7 @@ export class TasksComponent implements OnInit {
     priority: Priority.Medium,
     projectId: '',
     dueDate: '',
-    estimatedHours: null as number | null
+    estimatedHours: undefined as number | undefined
   };
 
   constructor(
@@ -955,7 +955,7 @@ export class TasksComponent implements OnInit {
       priority: task.priority,
       projectId: task.projectId,
       dueDate: this.formatDateForInput(task.dueDate),
-      estimatedHours: task.estimatedHours
+      estimatedHours: task.estimatedHours ?? undefined
     };
     this.showModal = true;
   }
@@ -974,7 +974,7 @@ export class TasksComponent implements OnInit {
       priority: Priority.Medium,
       projectId: '',
       dueDate: '',
-      estimatedHours: null
+      estimatedHours: undefined
     };
   }
 
