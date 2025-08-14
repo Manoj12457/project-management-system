@@ -1,0 +1,5 @@
+{
+  "devDependencies": {
+    "vite-plugin-angular": "^0.0.0"
+  }
+}
